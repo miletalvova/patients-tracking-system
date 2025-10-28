@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<!DOCTYPE html>
+<html>
+  <head>
+    <title><%= title %></title>
+    <link rel="stylesheet" href="/receptionist/bootstrap/css/bootstrap.min.css">
+    <link rel="stylesheet" href="/receptionist/stylesheets/style.css">
+
+  </head>
+  <body>
+    <div class="container-fluid">
+      <div class="mb-4">
+        <h1 class="mb-3">Receptionist</h1>
+        <div class="border-bottom border-2 w-100"></div>
+      </div>
+      <h2 class="text-center">Next Patient in Line to see the Dr.</h2>
+      <h2 id="nextNumber" class="text-center"></h2>
+      <div class="text-center">
+    <button type="button" class="btn btn-success mt-3 mb-3" onclick="callPatient()">Call patient</button>
+      </div>
+
+  </div>
+      <script src="/receptionist/javascripts/client.js"></script>
+      <script src="/receptionist/bootstrap/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>

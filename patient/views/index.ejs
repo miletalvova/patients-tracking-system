@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title><%= title %></title>
+    <link rel="stylesheet" href="/patients/bootstrap/css/bootstrap.min.css">
+    <link rel="stylesheet" href="/patients/stylesheets/style.css">
+
+  </head>
+  <body>
+    <div class="container-fluid">
+      <div class="mb-4">
+        <h1 class="mb-3">Patients</h1>
+        <div class="border-bottom border-2 w-100"></div>
+      </div>
+      <h2 class="text-center">Please take a number:</h2>
+      <h2 id="currentNumber" class="text-center"></h2>
+      
+      <div class="text-center">
+    <button type="button" class="btn btn-success mt-3 mb-3" onclick="takeNumber()">Take this Number</button>
+      </div>
+    <h3 id="yourNumber" class="text-center"></h3>
+
+  </div>
+      <script src="/patients/javascripts/ws-client.js"></script>
+      <!-- <script src="javascripts/ws-client.js"></script> -->
+      <script src="/patients/bootstrap/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>
